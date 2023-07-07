@@ -1,0 +1,1 @@
+- olt-dynamic-table changed to olt-ngx-table
