@@ -7,7 +7,8 @@ _(olt-dynamic-table will still work, but is deprecated)_
 import { OltNgxTableModule } from '@outerlimitstech/ngx-bootstrap/html-table';
 ```
 
-### Change all OltModalService 
+### OltModalService 
+Change imports for OltModalService 
 ```
 import { OltModalService } from '@outerlimitstech/ngx-bootstrap';
 ```
