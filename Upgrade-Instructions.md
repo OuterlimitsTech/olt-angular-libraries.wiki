@@ -1,7 +1,13 @@
 
 # 15.1.0
-- olt-dynamic-table changed to olt-ngx-table
-- Change all OltModalService 
+#### olt-dynamic-table
+olt-dynamic-table changed to olt-ngx-table 
+_(olt-dynamic-table will still work, but is deprecated)_
+```
+import { OltNgxTableModule } from '@outerlimitstech/ngx-bootstrap/html-table';
+```
+
+#### Change all OltModalService 
 ```
 import { OltModalService } from '@outerlimitstech/ngx-bootstrap';
 ```
