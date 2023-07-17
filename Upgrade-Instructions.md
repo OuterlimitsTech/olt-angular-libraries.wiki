@@ -15,5 +15,5 @@ import { OltModalService } from '@outerlimitstech/ngx-bootstrap';
 
 
 # 14.x to 15.0.x
-_This upgrade is from the interal @olt/core to @outerlimitstech/ngx-app-core_
+_This upgrade is from the internal @olt/core to @outerlimitstech/ngx-app-core_
 - Change all imports from @olt/core to @outerlimitstech/ngx-app-core
